@@ -166,41 +166,27 @@ docs/table_relationships.md
 
 ## Key Findings From Synthetic Data
 
-### 1. RNG and electricity facilities require different reporting logic
+A short business summary of the SQL outputs is available in `outputs/one_page_analysis_brief.md`.
 
-The synthetic facilities produce different outputs. Anaerobic digestion facilities generate RNG, while the biogas-to-electricity facility generates electricity.
+The one-page analysis brief summarizes the main project question, key findings, business interpretation, recommended dashboard metrics, and possible next steps.
 
-This matters because different facility types may create different revenue streams, credit types, reporting units, and compliance requirements.
+Main findings include:
 
-### 2. Feedstock rejection rates create operational risk
+1. RNG and electricity facilities require separate reporting logic because they produce different outputs and may generate different credit types.
 
-Feedstock rejection rates varied by facility and month. Higher rejection rates suggest possible contamination or intake quality issues.
+2. Feedstock rejection rates varied by facility and month, showing why contamination and accepted tons should be monitored as operational data quality metrics.
 
-For a real analyst, this would be important to monitor because rejected tons can reduce usable input, lower production potential, and create additional operational cost.
+3. Environmental credits were not always verified or sold in the same month they were generated, creating timing differences between production, credit status, and revenue.
 
-### 3. Credit generation does not immediately equal revenue
+4. Several facility-month records were flagged for revenue reconciliation review, showing the need to compare expected revenue against booked revenue and investigate large variances.
 
-Environmental credits were generated across credit types such as RINs, LCFS, RECs, and carbon credits. Some credits were verified or sold, while others remained pending.
+5. Missing, pending, or late audit documents appeared across production reports, credit verification, contract amendments, and revenue reconciliation, creating compliance and reporting risk.
 
-This creates a timing difference between physical production, credit verification, credit sales, and revenue recognition.
+The main business takeaway is that the analyst role connects the full workflow:
 
-### 4. Revenue reconciliation flags help identify exceptions
+Feedstock intake → facility production → environmental credit generation → contract/pricing terms → revenue reconciliation → audit documentation.
 
-Several facility-month records were flagged for reconciliation review because booked revenue differed from expected revenue.
-
-This type of exception report would help finance and commercial teams investigate pricing timing, unsold credits, documentation delays, or contract/reporting mismatches.
-
-### 5. Contract and audit tracking are important for reporting readiness
-
-Some contracts had pending amendments or near-term expiration dates. Some audit documents were missing, late, or pending.
-
-These issues create operational, commercial, and compliance risk. A useful analyst dashboard should track contract status and audit readiness alongside production and revenue.
-
-### 6. Policy-driven organics diversion affects the upstream data pipeline
-
-The synthetic generator data includes organizations such as universities, hospitals, and restaurant groups that may produce enough food waste to require diversion from disposal.
-
-This shows how policy can affect the upstream feedstock pipeline, which then connects to facility production, credit generation, and revenue reporting.
+This helps operations, finance, commercial, and compliance teams identify data quality issues, revenue exceptions, contract risks, and audit readiness gaps.
 
 ## Dashboard Mockup
 
