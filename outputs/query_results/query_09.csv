@@ -1,0 +1,22 @@
+month,facility_id,document_type,status
+2025-01,F001,Contract Amendment,Late
+2025-02,F001,Production Report,Missing
+2025-02,F002,Production Report,Late
+2025-02,F002,Revenue Reconciliation,Late
+2025-02,F003,Credit Verification,Pending
+2025-02,F003,Production Report,Missing
+2025-03,F001,Credit Verification,Late
+2025-03,F001,Production Report,Pending
+2025-03,F002,Credit Verification,Pending
+2025-04,F003,Contract Amendment,Late
+2025-05,F001,Contract Amendment,Pending
+2025-05,F001,Production Report,Pending
+2025-05,F001,Revenue Reconciliation,Pending
+2025-05,F003,Contract Amendment,Late
+2025-05,F003,Credit Verification,Missing
+2025-05,F003,Production Report,Late
+2025-06,F001,Credit Verification,Late
+2025-06,F001,Production Report,Pending
+2025-06,F002,Contract Amendment,Missing
+2025-06,F002,Production Report,Pending
+2025-06,F003,Production Report,Pending

@@ -1,0 +1,5 @@
+contract_id,facility_id,counterparty,product_type,pricing_type,start_date,end_date,contracted_volume,amendment_status
+C001,F001,Utility A,RNG,Index-based,2024-01-01,2026-12-31,12000,None
+C002,F001,Fuel Buyer B,RIN,Market,2024-06-01,2025-09-30,2500,Pending
+C003,F002,Credit Broker C,LCFS,Fixed,2025-01-01,2026-03-31,1800,None
+C004,F003,Power Buyer D,Electricity,Index-based,2024-03-01,2025-08-31,4000,Review

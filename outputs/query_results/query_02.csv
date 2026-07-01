@@ -1,0 +1,19 @@
+month,facility_name,gross_tons,accepted_tons,rejected_tons,rejection_rate
+2025-01,Bay State AD Facility,213.73,193.03,20.71,0.097
+2025-01,Pioneer Valley Organics,409.87,387.28,22.59,0.055
+2025-01,South Shore Bioenergy,464.48,439.48,25.01,0.054
+2025-02,Bay State AD Facility,144.56,128.93,15.63,0.108
+2025-02,Pioneer Valley Organics,453.7,423.71,29.98,0.066
+2025-02,South Shore Bioenergy,415.99,388.8,27.18,0.065
+2025-03,South Shore Bioenergy,162.34,152.95,9.39,0.058
+2025-03,Pioneer Valley Organics,362.64,345.42,17.23,0.048
+2025-03,Bay State AD Facility,235.85,227.6,8.25,0.035
+2025-04,Bay State AD Facility,57.35,50.61,6.73,0.117
+2025-04,South Shore Bioenergy,446.9,412.56,34.34,0.077
+2025-04,Pioneer Valley Organics,306.82,288.95,17.86,0.058
+2025-05,Pioneer Valley Organics,465.53,427.06,38.48,0.083
+2025-05,Bay State AD Facility,92.78,86.58,6.19,0.067
+2025-05,South Shore Bioenergy,448.57,420.65,27.92,0.062
+2025-06,Pioneer Valley Organics,310.6,283.63,26.97,0.087
+2025-06,South Shore Bioenergy,606.19,571.53,34.65,0.057
+2025-06,Bay State AD Facility,289.91,275.91,13.99,0.048

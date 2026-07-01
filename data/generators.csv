@@ -1,0 +1,11 @@
+generator_id,generator_type,city,state,estimated_food_waste_tons_per_week,subject_to_ma_organics_ban
+G001,Hospital,Quincy,MA,1.95,True
+G002,Restaurant Group,Cambridge,MA,0.32,False
+G003,University,Lowell,MA,0.36,False
+G004,Restaurant Group,Worcester,MA,1.72,True
+G005,Restaurant Group,Quincy,MA,1.38,True
+G006,Food Manufacturer,Worcester,MA,0.43,False
+G007,University,Quincy,MA,2.93,True
+G008,University,Lowell,MA,0.93,True
+G009,University,Boston,MA,0.54,True
+G010,Restaurant Group,Quincy,MA,1.97,True

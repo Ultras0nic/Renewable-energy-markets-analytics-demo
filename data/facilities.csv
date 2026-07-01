@@ -1,0 +1,4 @@
+facility_id,facility_name,state,facility_type,feedstock_type,monthly_capacity_tons,accepts_packaged_food
+F001,Bay State AD Facility,MA,Anaerobic Digestion,Food Waste,4500,True
+F002,Pioneer Valley Organics,MA,Anaerobic Digestion,Food Waste + FOG,3800,True
+F003,South Shore Bioenergy,MA,Biogas-to-Electricity,Food Waste,3000,False

@@ -1,0 +1,12 @@
+month,facility_id,credit_type,vintage,quantity_generated,quantity_verified,status
+2025-01,F001,LCFS,2025,64.11,54.81,Pending
+2025-01,F001,RIN,2025,49.04,48.49,Pending
+2025-01,F002,RIN,2025,85.88,82.78,Pending
+2025-02,F001,Carbon Credit,2025,41.24,36.55,Pending
+2025-02,F001,RIN,2025,28.53,25.98,Pending
+2025-03,F003,Carbon Credit,2025,0.0,0.0,Pending
+2025-03,F001,LCFS,2025,89.95,89.73,Pending
+2025-04,F001,LCFS,2025,16.98,16.09,Pending
+2025-04,F003,REC,2025,359.2,277.02,Pending
+2025-05,F003,Carbon Credit,2025,0.0,0.0,Pending
+2025-06,F002,Carbon Credit,2025,119.38,118.97,Pending

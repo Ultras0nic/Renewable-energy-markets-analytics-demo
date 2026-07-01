@@ -1,0 +1,19 @@
+month,facility_name,energy_revenue,credit_revenue,expected_revenue,booked_revenue,variance,reconciliation_status
+2025-04,South Shore Bioenergy,21584.82,6201.84,27786.66,25652.96,-2133.7,Review
+2025-01,South Shore Bioenergy,19833.72,2350.49,22184.2,20699.67,-1484.53,Review
+2025-03,Pioneer Valley Organics,10822.51,8344.82,19167.33,17746.44,-1420.89,Review
+2025-01,Pioneer Valley Organics,11257.78,4851.69,16109.47,14922.04,-1187.43,Review
+2025-06,Pioneer Valley Organics,8391.84,5642.66,14034.5,13198.23,-836.28,Review
+2025-06,South Shore Bioenergy,23379.56,4357.62,27737.18,28384.75,647.57,OK
+2025-02,South Shore Bioenergy,21459.01,7213.92,28672.93,28078.69,-594.23,OK
+2025-02,Bay State AD Facility,4339.63,3562.27,7901.9,7346.97,-554.93,Review
+2025-02,Pioneer Valley Organics,9567.84,4258.4,13826.24,14375.44,549.2,OK
+2025-03,South Shore Bioenergy,7114.41,1379.0,8493.41,9030.48,537.06,Review
+2025-04,Pioneer Valley Organics,5850.18,2172.09,8022.26,7691.71,-330.56,OK
+2025-05,Pioneer Valley Organics,9567.06,8278.74,17845.8,18113.04,267.24,OK
+2025-03,Bay State AD Facility,6105.6,4086.45,10192.05,9978.28,-213.77,OK
+2025-01,Bay State AD Facility,4888.56,2272.65,7161.21,7005.69,-155.52,OK
+2025-04,Bay State AD Facility,1180.95,520.05,1701.01,1594.1,-106.91,Review
+2025-06,Bay State AD Facility,3441.42,3311.48,6752.9,6846.72,93.83,OK
+2025-05,Bay State AD Facility,1278.11,1097.06,2375.17,2309.61,-65.56,OK
+2025-05,South Shore Bioenergy,25485.28,3020.77,28506.04,28498.94,-7.11,OK

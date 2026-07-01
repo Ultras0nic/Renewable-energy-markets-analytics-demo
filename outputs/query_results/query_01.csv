@@ -1,0 +1,19 @@
+month,facility_name,rng_mmbtu,electricity_mwh,downtime_hours,data_quality_flag
+2025-01,Pioneer Valley Organics,1021.53,0.0,27.8,OK
+2025-01,Bay State AD Facility,454.13,0.0,12.7,OK
+2025-01,South Shore Bioenergy,0.0,282.87,39.6,OK
+2025-02,Pioneer Valley Organics,990.33,0.0,11.7,OK
+2025-02,Bay State AD Facility,327.73,0.0,29.6,OK
+2025-02,South Shore Bioenergy,0.0,402.05,36.5,OK
+2025-03,Pioneer Valley Organics,1004.39,0.0,13.5,OK
+2025-03,Bay State AD Facility,559.78,0.0,26.0,OK
+2025-03,South Shore Bioenergy,0.0,96.75,1.4,OK
+2025-04,Pioneer Valley Organics,547.54,0.0,14.4,OK
+2025-04,Bay State AD Facility,106.68,0.0,23.6,OK
+2025-04,South Shore Bioenergy,0.0,359.2,8.6,OK
+2025-05,Pioneer Valley Organics,1097.32,0.0,39.0,OK
+2025-05,Bay State AD Facility,128.68,0.0,21.3,OK
+2025-05,South Shore Bioenergy,0.0,332.85,10.8,OK
+2025-06,Pioneer Valley Organics,672.82,0.0,6.9,OK
+2025-06,Bay State AD Facility,403.85,0.0,38.5,OK
+2025-06,South Shore Bioenergy,0.0,392.78,28.6,OK
